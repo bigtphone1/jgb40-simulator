@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "40年国債 取り崩しシミュレーター",
+  "short_name": "40年国債",
+  "description": "利息・生活費・一部売却・追加購入・市場利回りの変化を年ごとに試算",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#17365f",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
